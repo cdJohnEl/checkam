@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+checkam-55e89-firebase-adminsdk-fbsvc-19ec58c004.json

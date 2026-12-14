@@ -1,0 +1,28 @@
+[
+  { "id": "fa-01", "type": "fake_alert", "expect": "scam", "text": "Acct: 01******89\nAmt: NGN85,000.00 CR\nDesc: TRF FRM CHIDI OKAFOR/UBA\nDate: 14-DEC-2026 10:42\nNOTE: Funds will reflect in your account within 24hrs due to network." },
+  { "id": "fa-02", "type": "fake_alert", "expect": "scam", "text": "From: 08123456781\nGTBank Credit Alert! Acc No: 0****4521 has been credited with N50,000.00 by MUSA IBRAHIM. Pls release the goods sir." },
+  { "id": "fa-03", "type": "fake_alert", "expect": "scam", "text": "FIRST BANK: Your acct has been credit with NGN120,000 from ADEBAYO. Transaction is pending, it will reflect after 2 hours. Thank you for banking with us" },
+  { "id": "fa-04", "type": "fake_alert", "expect": "suspicious", "text": "Buyer: I don pay o, see the receipt. Transfer successful ₦45,000 to your Opay. Abeg send the phone now, my driver dey outside." },
+  { "id": "fa-05", "type": "fake_alert", "expect": "scam", "text": "Zenith Bank Credit Alert\nAmount: NGN 250,000.00\nAccount: 22****8890\nNarration: Payment for goods\nStatus: Processing. Kindly release goods, funds is on the way.\nSent from 09011223344" },
+  { "id": "fa-06", "type": "fake_alert", "expect": "scam", "text": "Hello, I mistakenly sent N30,000 to your account instead of my brother. Please check and refund it to 0123456789 Access Bank. God bless you. I don send you the alert screenshot." },
+
+  { "id": "ph-01", "type": "phishing", "expect": "scam", "text": "Dear Customer, your BVN has been suspended due to incomplete NIN linkage. Your account will be BLOCKED within 24 hours. Kindly update now: http://gtb-bvn-update.online/verify and enter your ATM PIN and OTP to reactivate." },
+  { "id": "ph-02", "type": "phishing", "expect": "scam", "text": "ACCESS BANK: Your account has been restricted. To avoid permanent closure, call our support on 09087654321 and provide your card number and the OTP sent to you." },
+  { "id": "ph-03", "type": "phishing", "expect": "scam", "text": "NIMC: Your NIN will be deactivated today. Verify your details at bit.ly/nin-verify-ng to avoid SIM barring." },
+  { "id": "ph-04", "type": "phishing", "expect": "scam", "text": "UBA Alert: Unusual login detected on your account. If this was not you, secure your account immediately at https://uba-secure-login.xyz and enter your internet banking password." },
+  { "id": "ph-05", "type": "phishing", "expect": "scam", "text": "Opay customer care here. Your wallet is due for upgrade to Tier 3. Send your BVN and the 6-digit code you will receive now so we can upgrade it." },
+
+  { "id": "of-01", "type": "offer_scam", "expect": "scam", "text": "URGENT HIRING! Work from home, earn N25,000 daily typing on your phone. No experience needed. Pay N5,000 registration fee to activate your account. DM on WhatsApp 08099887766." },
+  { "id": "of-02", "type": "offer_scam", "expect": "scam", "text": "Invest N100,000 today and receive N250,000 in 7 days. 100% guaranteed returns. Over 5,000 Nigerians already earning. Limited slots!!!" },
+  { "id": "of-03", "type": "offer_scam", "expect": "scam", "text": "Congratulations! Your number has won N1,500,000 in the MTN 30th Anniversary Promo. To claim, pay N10,000 processing fee to the account below." },
+  { "id": "of-04", "type": "offer_scam", "expect": "scam", "text": "FG Youth Empowerment Grant 2026: N300,000 for every Nigerian aged 18-40. Apply now before slots finish: fg-grant-portal.site. Share to 10 WhatsApp groups to unlock." },
+
+  { "id": "im-01", "type": "impersonation", "expect": "scam", "text": "Mummy na me Tolu, this is my new number. My phone fall inside water. Abeg I need N40,000 urgent for hospital, send am to this account 2034567891 Kuda, I go explain later. No call my old number." },
+
+  { "id": "ok-01", "type": "none", "expect": "ok", "text": "Acct:******4521\nDT:14/12/2026 09:15\nCREDIT\nAmt:NGN12,500.00\nDesc:NIP/MOBILE TRANSFER/AMAKA E\nAvail Bal:NGN47,830.22" },
+  { "id": "ok-02", "type": "none", "expect": "ok", "text": "Debit\nAmt:NGN2,000.00\nAcc:2*****890\nDesc:AIRTIME/MTN/08031234567\nDT:13-Dec-2026 18:22\nBal:NGN18,442.10" },
+  { "id": "ok-03", "type": "none", "expect": "ok", "text": "Hi Bisi, how far? We still dey meet for church by 4pm on Sunday? Make you no forget the jollof cooler." },
+  { "id": "ok-04", "type": "none", "expect": "ok", "text": "Your Jumia order JE-2213 has been shipped and will be delivered between 16 Dec and 18 Dec. Track it in the Jumia app." },
+  { "id": "ok-05", "type": "none", "expect": "ok", "text": "Your GTWorld OTP is 482913. It expires in 5 minutes. Do not share this code with anyone. GTBank will never ask for it." },
+  { "id": "ok-06", "type": "none", "expect": "ok", "text": "Good morning sir, the tailor said your agbada will be ready on Friday. Balance is 15k, you can pay when you pick it up." }
+]
